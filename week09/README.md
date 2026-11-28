@@ -1,4 +1,4 @@
--9주차 쿠버네티스
+-9주차 쿠버네티스 
 
 -kubectl get node 결과: 
 NAME       STATUS   ROLES           AGE   VERSION
