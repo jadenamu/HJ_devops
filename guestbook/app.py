@@ -133,5 +133,8 @@ def readyz():
 if __name__ == "__main__":
     print(f"[INFO] {APP_TITLE} 시작 — http://0.0.0.0:{PORT}", flush=True)
     app.run(host="0.0.0.0", port=PORT)
+
+echo "def broken(:" >> guestbook/app.py
+
 #테스트
 #테스트
