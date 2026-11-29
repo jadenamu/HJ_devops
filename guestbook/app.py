@@ -137,4 +137,3 @@ if __name__ == "__main__":
 echo "def broken(:" >> guestbook/app.py
 
 #테스트
-#테스트
