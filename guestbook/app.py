@@ -96,7 +96,6 @@ def index():
         entries=get_entries(),
         storage="Redis" if redis_client else "Memory",
     )
-    print(APP_TITL)
 
 
 @app.route("/add", methods=["POST"])
@@ -134,6 +133,7 @@ def readyz():
 if __name__ == "__main__":
     print(f"[INFO] {APP_TITLE} 시작 — http://0.0.0.0:{PORT}", flush=True)
     app.run(host="0.0.0.0", port=PORT)
+
 
 
 
