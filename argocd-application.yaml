@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/jadenamu/devops.git
+    repoURL: https://github.com/jadenamu/HJ_devops.git
     targetRevision: main
     path: guestbook/k8s
   destination:
